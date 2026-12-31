@@ -28,3 +28,12 @@ AppSecret、共享密钥、管理员密码都不在仓库里：AppSecret 通过�
 
 - 未认证的个人订阅号可用官方 `draft/add` 建草稿，但 API 直接发表/群发与数据统计（datacube）接口需要企业认证；定时发表走公众号后台网页操作。
 - 上游技能部分遵循其各自许可证（Apache-2.0 / AGPL-3.0）；其余代码供参考学习。
+
+## 致谢
+
+本项目站在开源社区的肩膀上，特别感谢以下上游技能的作者们无私开源：
+
+- [aiworkskills/wechat-article-skills](https://github.com/aiworkskills/wechat-article-skills)（Apache-2.0）— 微信公众号 AI 运营全流程 Skill：选题、写稿、审稿、排版、配图、发布。本仓库 `skills/wechat_official_account/upstream/` 为其原件，写稿方法论亦学自于此。
+- [isjiamu/gzh-design-skill](https://github.com/isjiamu/gzh-design-skill)（AGPL-3.0）— 把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML，6 套精选主题 + 主题生成器 + 双关卡校验。本仓库 `skills/gzh_design/` 为其原件。
+
+没有这些开源工作，这套运营代码无从谈起。欢迎去上游仓库点 Star 支持作者。
