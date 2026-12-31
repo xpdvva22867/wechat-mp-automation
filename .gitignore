@@ -1,0 +1,16 @@
+# Secrets — never commit
+shared_key
+appsecret
+admin.json
+setup_token
+admin_setup_token
+*.key
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Sync metadata
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*

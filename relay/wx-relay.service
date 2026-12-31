@@ -1,0 +1,13 @@
+[Unit]
+Description=WeChat Official Account API relay
+After=network.target
+
+[Service]
+Type=simple
+Environment=TZ=Asia/Shanghai
+ExecStart=/usr/bin/python3 /root/wx-relay/relay.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
